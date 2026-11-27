@@ -135,3 +135,9 @@ entièrement autonome sans backend.
 
 Conserver `USE_MOCK = false` avant de livrer
 ou de présenter la version utilisant l'API réelle.
+
+## Connexion de démonstration
+
+Identifiant : sophiemartin
+
+Mot de passe : password123
